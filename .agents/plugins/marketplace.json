@@ -1,0 +1,20 @@
+{
+  "name": "janitor",
+  "interface": {
+    "displayName": "Janitor"
+  },
+  "plugins": [
+    {
+      "name": "janitor",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

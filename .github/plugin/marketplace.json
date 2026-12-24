@@ -1,0 +1,16 @@
+{
+  "name": "janitor",
+  "description": "Makes your coding agent find and delete everything it made while working and forgot to clean up.",
+  "owner": {
+    "name": "JonathanGrinfeld",
+    "url": "https://github.com/JonathanGrinfeld"
+  },
+  "plugins": [
+    {
+      "name": "janitor",
+      "description": "Makes your coding agent find and delete everything it made while working and forgot to clean up.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
