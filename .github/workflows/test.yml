@@ -15,6 +15,11 @@ jobs:
         exclude:
           - os: macos-latest # has no Python 3.8
             python: "3.8"
+          - os: ubuntu-latest # neither has this one
+            python: "3.8"
+        include:
+          - os: ubuntu-24.04
+            python: "3.8"
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v7
