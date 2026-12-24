@@ -375,7 +375,7 @@ def parse_since(text):
             moment = dt.datetime.fromisoformat(text.replace("Z", "+00:00")).timestamp()
         except ValueError:
             raise argparse.ArgumentTypeError("%r is not an age (3h), a time (2026-12-23T18:00) or an existing path" % text)
-    if moment > time.time():
+    if moment > time.time() + 1:  # the clock can lag a bit behind the file system
         raise argparse.ArgumentTypeError("%s is in the future" % text)
     return int(moment)  # Linux gives creation times in whole seconds
 
